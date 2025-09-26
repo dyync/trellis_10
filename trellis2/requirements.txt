@@ -16,4 +16,3 @@ numpy
 requests
 datasets
 accelerate
-git+https://github.com/microsoft/TRELLIS.git#subdirectory=trellis3d
